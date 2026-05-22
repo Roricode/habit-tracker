@@ -1,0 +1,68 @@
+{
+  "habits": [
+    {
+      "id": 1,
+      "name": "Boire 2L d eau",
+      "description": "8 verres par jour",
+      "created_at": "2026-05-22",
+      "is_active": 1
+    },
+    {
+      "id": 2,
+      "name": "sport",
+      "description": null,
+      "created_at": "2026-05-22",
+      "is_active": 1
+    },
+    {
+      "id": 3,
+      "name": "dormir",
+      "description": null,
+      "created_at": "2026-05-22",
+      "is_active": 1
+    },
+    {
+      "id": 4,
+      "name": "courir",
+      "description": null,
+      "created_at": "2026-05-22",
+      "is_active": 1
+    },
+    {
+      "id": 5,
+      "name": "danser",
+      "description": null,
+      "created_at": "2026-05-22",
+      "is_active": 1
+    }
+  ],
+  "completions": [
+    {
+      "id": 1,
+      "habit_id": 1,
+      "completed_date": "2026-05-22"
+    },
+    {
+      "id": 2,
+      "habit_id": 2,
+      "completed_date": "2026-05-22"
+    },
+    {
+      "id": 3,
+      "habit_id": 3,
+      "completed_date": "2026-05-22"
+    },
+    {
+      "id": 4,
+      "habit_id": 4,
+      "completed_date": "2026-05-22"
+    },
+    {
+      "id": 5,
+      "habit_id": 5,
+      "completed_date": "2026-05-22"
+    }
+  ],
+  "nextHabitId": 6,
+  "nextCompletionId": 6
+}
